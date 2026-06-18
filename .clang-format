@@ -1,0 +1,13 @@
+Language: Cpp
+BasedOnStyle: Google
+AccessModifierOffset: -2
+AlignArrayOfStructures: Left
+AlignConsecutiveAssignments: Consecutive
+AlignConsecutiveMacros: Consecutive
+AllowShortFunctionsOnASingleLine: Empty
+BreakAfterAttributes: Always
+BreakBeforeBraces: Linux
+ColumnLimit: 120
+IndentWidth: 2
+MaxEmptyLinesToKeep: 1
+PointerAlignment: Left
